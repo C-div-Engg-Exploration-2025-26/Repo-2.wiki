@@ -1,5 +1,5 @@
 
-# TEAM Number - 02
+
 
 ## Activity 1
 
@@ -28,4 +28,13 @@
 | 1 | Balancing Mechanism | Two-wheel inverted pendulum | Reaction wheel | Bipedal balancing | Ball balancing |
 | 2 | Movement | DC gear motors | Stepper motors | BLDC motors | Servo motors |
 | 3 | Sensors | Ultrasonic sensor | IR sensor | IMU sensor | Camera vision |
-| 4 | Controller | Arduino Uno | Arduino Nano | ESP32 | Raspberry Pi Pico |
+| 4 | Controller | Arduino Uno | Arduino Nano | ESP32 | Raspberry Pi Pico | 
+
+# CONCEPT DESIGN
+
+| Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|------------|-------------|-----------|-----------|-----------|-----------|
+| 1 | Balancing Mechanism | Two-wheel inverted pendulum | Reaction wheel | Bipedal balancing | Ball balancing |
+| 2 | Movement | DC gear motors | Single wheel + reaction flywheel | DC gear motors / Servo motors | Servo motors |
+| 3 | Sensor | Ultrasonic sensor | IR sensor | IMU sensor | LiDAR |
+| 4 | Controller | Arduino Nano | ESP32 | Arduino Uno / Arduino Nano | Raspberry Pi Pico |
