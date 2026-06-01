@@ -1,6 +1,5 @@
 # Product Architecture
 
-**Activity 2 (2.1 & 2.2) – 20 mins**
 
 ## Activity 2.1 : Functional Clustering
 
@@ -26,4 +25,34 @@
 |----------|-----------|
 | 1 | Balancing |
 | 2 | Movement |
-| 3 | Control |
+| 3 | Control |  
+
+# Activity 3 : Interaction Details
+
+## Balancing
+
+|                | Obstacle Detect | Tilt Sensing |
+|----------------|----------------|--------------|
+| Spatial        | ☐ | ☐ |
+| Data           | ☑ | ☑ |
+| Material       | ☐ | ☐ |
+
+---
+
+## Movement
+
+|                | Control Unit | Support Unit |
+|----------------|-------------|-------------|
+| Spatial        | ☑ | ☑ |
+| Data           | ☑ | ☐ |
+| Material       | ☑ | ☑ |
+
+---
+
+## Control
+
+|                | On/Off Button | Emergency Stop |
+|----------------|--------------|---------------|
+| Spatial        | ☐ | ☐ |
+| Data           | ☐ | ☐ |
+| Material       | ☑ | ☑ |
