@@ -19,4 +19,13 @@
 | 12 |  |  |
 | 13 |  |  |
 | 14 |  |  |
-| 15 |  |  |
+| 15 |  |  | 
+
+# Activity - 3 : Morphological Chart
+
+| Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
+|------------|-------------|---------|---------|---------|---------|
+| 1 | Balancing Mechanism | Two-wheel inverted pendulum | Reaction wheel | Bipedal balancing | Ball balancing |
+| 2 | Movement | DC gear motors | Stepper motors | BLDC motors | Servo motors |
+| 3 | Sensors | Ultrasonic sensor | IR sensor | IMU sensor | Camera vision |
+| 4 | Controller | Arduino Uno | Arduino Nano | ESP32 | Raspberry Pi Pico |
