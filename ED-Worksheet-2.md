@@ -37,4 +37,20 @@
 | 1 | Balancing Mechanism | Two-wheel inverted pendulum | Reaction wheel | Bipedal balancing | Ball balancing |
 | 2 | Movement | DC gear motors | Single wheel + reaction flywheel | DC gear motors / Servo motors | Servo motors |
 | 3 | Sensor | Ultrasonic sensor | IR sensor | IMU sensor | LiDAR |
-| 4 | Controller | Arduino Nano | ESP32 | Arduino Uno / Arduino Nano | Raspberry Pi Pico |
+| 4 | Controller | Arduino Nano | ESP32 | Arduino Uno / Arduino Nano | Raspberry Pi Pico | 
+
+# Activity 2 - Function Tree
+
+## SELF-BALANCING BOT
+
+### 1. Balancing
+- Obstacle Detection
+- Tilt Sensing
+
+### 2. Movement
+- Smooth Movement
+- Avoid Obstacle and Move in Different Direction
+
+### 3. Control
+- Emergency Stop When Obstacle is Detected
+- ON/OFF Button to Start or Stop the Bot
